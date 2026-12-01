@@ -15,8 +15,6 @@ website:
         text: Início
       - href: programa.qmd
         text: Programa
-      - href: metodologia.qmd
-        text: Metodologia
       - href: materiais.qmd
         text: Materiais
       - href: avaliacao.qmd

@@ -7,14 +7,14 @@ title: "Avaliação"
 ::: {.media-2col}
 
 ::: {.media-texto}
-A avaliação é composta por quatro provas (prosaicamente denominadas $\text{P}_1$, $\text{P}_2$, $\text{P}_3$ e $\text{P}_4$). Enquanto as três primeiras são não cumulativas, a última cobre o conteúdo de todo o semestre. Exclusivamente para a $\text{P}_4$, é permitida a consulta a uma folha de tamanho A4 (frente e verso) com anotações escritas à mão pelo próprio estudante.
+A avaliação é composta por três provas (prosaicamente denominadas $\text{P}_1$, $\text{P}_2$ e $\text{P}_3$). Enquanto a $\text{P}_1$ abordará apenas um "conteúdo novo", a $\text{P}_2$ e a $\text{P}_3$  serão parcialmente cumulativas, cobrindo majoritariamente o conteúdo novo, mas incluindo questões do conteúdo novo da prova imediatamente anterior.
 :::
 
 ::: {.media-formula}
 [Cálculo da Média Semestral]{.rotulo}
 
 $$
-\text{MS} \doteq \frac{\text{P}_1 + \text{P}_2 + \text{P}_3 + 3 \cdot \text{P}_4}{6}
+\text{MS} \doteq \frac{2 \cdot \left( \text{P}_1 + \text{P}_1 \right) + 3 \cdot \text{P}_3 }{7}
 $$
 :::
 
@@ -22,18 +22,19 @@ $$
 
 ## Calendário
 
-| Avaliação |    Data    | Peso |
-|:---------:|:----------:|:----:|
-| $\text{P}_1$        | xx/xx/2027 |  1   |
-| $\text{P}_2$        | xx/xx/2027 |  1   |
-| $\text{P}_3$        | xx/xx/2027 |  1   |
-| $\text{P}_4$        | xx/xx/2027 |  3   |
-
-: {tbl-colwidths="[25,45,30]"}
-
 ::: {.callout-warning appearance="simple" icon=false}
 As datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula.
 :::
+
+| Avaliação |    Data    | Peso | Conteúdo Novo | Conteúdo Anterior |
+|:---------:|:----------:|:----:|:-------------:|:-----------------:|
+| $\text{P}_1$ | xx/xx/2027 | 2  |     100%      |        0%         |
+| $\text{P}_2$ | xx/xx/2027 | 3  |      85%      |        15%        |
+| $\text{P}_3$ | xx/xx/2027 | 3  |      80%      |        20%        |
+
+: {tbl-colwidths="[16,19,15,25,25]"}
+
+Pesos e proporções foram calibrados para que cada terço do conteúdo do semestre corresponda, aproximadamente, a um terço da nota final.
 
 ## Aprovação
 
@@ -41,7 +42,7 @@ Será considerado aprovado o discente que obtiver média final igual ou superior
 
 ## Segunda Chamada
 
-Será concedida a **avaliação em segunda chamada** apenas sob justificativa baseada nos casos previstos pela [Resolução CONSEPE nº 63/2018](https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660) (art. 7º).
+Será concedida a avaliação em segunda chamada apenas sob justificativa baseada nos casos previstos pela [Resolução CONSEPE nº 63/2018](https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660) (art. 7º).
 
 ## Frequência
 
