@@ -39,14 +39,14 @@
     "href": "avaliacao.html",
     "title": "Avaliação",
     "section": "",
-    "text": "A avaliação é composta por quatro provas (prosaicamente denominadas \\(\\text{P}_1\\), \\(\\text{P}_2\\), \\(\\text{P}_3\\) e \\(\\text{P}_4\\)). Enquanto as três primeiras são não cumulativas, a última cobre o conteúdo de todo o semestre. Exclusivamente para a \\(\\text{P}_4\\), é permitida a consulta a uma folha de tamanho A4 (frente e verso) com anotações escritas à mão pelo próprio estudante.\n\n\nCálculo da Média Semestral\n\\[\n\\text{MS} \\doteq \\frac{\\text{P}_1 + \\text{P}_2 + \\text{P}_3 + 3 \\cdot \\text{P}_4}{6}\n\\]"
+    "text": "A avaliação é composta por três provas (prosaicamente denominadas \\(\\text{P}_1\\), \\(\\text{P}_2\\) e \\(\\text{P}_3\\)). Enquanto a \\(\\text{P}_1\\) abordará apenas um “conteúdo novo”, a \\(\\text{P}_2\\) e a \\(\\text{P}_3\\) serão parcialmente cumulativas, cobrindo majoritariamente o conteúdo novo, mas incluindo questões do conteúdo novo da prova imediatamente anterior.\n\n\nCálculo da Média Semestral\n\\[\n\\text{MS} \\doteq \\frac{2 \\cdot \\left( \\text{P}_1 + \\text{P}_1 \\right) + 3 \\cdot \\text{P}_3 }{7}\n\\]"
   },
   {
     "objectID": "avaliacao.html#calendário",
     "href": "avaliacao.html#calendário",
     "title": "Avaliação",
     "section": "Calendário",
-    "text": "Calendário\n\n\n\n\n\n\n\n\nAvaliação\nData\nPeso\n\n\n\n\n\\(\\text{P}_1\\)\nxx/xx/2027\n1\n\n\n\\(\\text{P}_2\\)\nxx/xx/2027\n1\n\n\n\\(\\text{P}_3\\)\nxx/xx/2027\n1\n\n\n\\(\\text{P}_4\\)\nxx/xx/2027\n3\n\n\n\n\n\n\n\n\n\nAs datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula."
+    "text": "Calendário\n\n\n\n\n\n\nAs datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAvaliação\nData\nPeso\nConteúdo Novo\nConteúdo Anterior\n\n\n\n\n\\(\\text{P}_1\\)\nxx/xx/2027\n2\n100%\n0%\n\n\n\\(\\text{P}_2\\)\nxx/xx/2027\n3\n85%\n15%\n\n\n\\(\\text{P}_3\\)\nxx/xx/2027\n3\n80%\n20%\n\n\n\nPesos e proporções foram calibrados para que cada terço do conteúdo do semestre corresponda, aproximadamente, a um terço da nota final."
   },
   {
     "objectID": "avaliacao.html#aprovação",

@@ -136,10 +136,6 @@ window.Quarto = {
 <span class="menu-text">Programa</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./metodologia.html"> 
-<span class="menu-text">Metodologia</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./materiais.html"> 
 <span class="menu-text">Materiais</span></a>
   </li>  
@@ -184,53 +180,17 @@ window.Quarto = {
 
 <div class="media-2col">
 <div class="media-texto">
-<p>A avaliação é composta por quatro provas (prosaicamente denominadas <span class="math inline">\(\text{P}_1\)</span>, <span class="math inline">\(\text{P}_2\)</span>, <span class="math inline">\(\text{P}_3\)</span> e <span class="math inline">\(\text{P}_4\)</span>). Enquanto as três primeiras são não cumulativas, a última cobre o conteúdo de todo o semestre. Exclusivamente para a <span class="math inline">\(\text{P}_4\)</span>, é permitida a consulta a uma folha de tamanho A4 (frente e verso) com anotações escritas à mão pelo próprio estudante.</p>
+<p>A avaliação é composta por três provas (prosaicamente denominadas <span class="math inline">\(\text{P}_1\)</span>, <span class="math inline">\(\text{P}_2\)</span> e <span class="math inline">\(\text{P}_3\)</span>). Enquanto a <span class="math inline">\(\text{P}_1\)</span> abordará apenas um “conteúdo novo”, a <span class="math inline">\(\text{P}_2\)</span> e a <span class="math inline">\(\text{P}_3\)</span> serão parcialmente cumulativas, cobrindo majoritariamente o conteúdo novo, mas incluindo questões do conteúdo novo da prova imediatamente anterior.</p>
 </div>
 <div class="media-formula">
 <p><span class="rotulo">Cálculo da Média Semestral</span></p>
 <p><span class="math display">\[
-\text{MS} \doteq \frac{\text{P}_1 + \text{P}_2 + \text{P}_3 + 3 \cdot \text{P}_4}{6}
+\text{MS} \doteq \frac{2 \cdot \left( \text{P}_1 + \text{P}_1 \right) + 3 \cdot \text{P}_3 }{7}
 \]</span></p>
 </div>
 </div>
 <section id="calendário" class="level2">
 <h2 class="anchored" data-anchor-id="calendário">Calendário</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 45%">
-<col style="width: 30%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: center;">Avaliação</th>
-<th style="text-align: center;">Data</th>
-<th style="text-align: center;">Peso</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(\text{P}_1\)</span></td>
-<td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(\text{P}_2\)</span></td>
-<td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(\text{P}_3\)</span></td>
-<td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(\text{P}_4\)</span></td>
-<td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">3</td>
-</tr>
-</tbody>
-</table>
 <div class="callout callout-style-simple callout-warning no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -241,6 +201,48 @@ window.Quarto = {
 </div>
 </div>
 </div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 19%">
+<col style="width: 15%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Avaliação</th>
+<th style="text-align: center;">Data</th>
+<th style="text-align: center;">Peso</th>
+<th style="text-align: center;">Conteúdo Novo</th>
+<th style="text-align: center;">Conteúdo Anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\text{P}_1\)</span></td>
+<td style="text-align: center;">xx/xx/2027</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">100%</td>
+<td style="text-align: center;">0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\text{P}_2\)</span></td>
+<td style="text-align: center;">xx/xx/2027</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">85%</td>
+<td style="text-align: center;">15%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\text{P}_3\)</span></td>
+<td style="text-align: center;">xx/xx/2027</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">80%</td>
+<td style="text-align: center;">20%</td>
+</tr>
+</tbody>
+</table>
+<p>Pesos e proporções foram calibrados para que cada terço do conteúdo do semestre corresponda, aproximadamente, a um terço da nota final.</p>
 </section>
 <section id="aprovação" class="level2">
 <h2 class="anchored" data-anchor-id="aprovação">Aprovação</h2>
@@ -248,7 +250,7 @@ window.Quarto = {
 </section>
 <section id="segunda-chamada" class="level2">
 <h2 class="anchored" data-anchor-id="segunda-chamada">Segunda Chamada</h2>
-<p>Será concedida a <strong>avaliação em segunda chamada</strong> apenas sob justificativa baseada nos casos previstos pela <a href="https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660">Resolução CONSEPE nº 63/2018</a> (art. 7º).</p>
+<p>Será concedida a avaliação em segunda chamada apenas sob justificativa baseada nos casos previstos pela <a href="https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660">Resolução CONSEPE nº 63/2018</a> (art. 7º).</p>
 </section>
 <section id="frequência" class="level2">
 <h2 class="anchored" data-anchor-id="frequência">Frequência</h2>
