@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8101c33678da046b758ad8b2799f3f1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e19067644a687b10bce9619f7f10f6ab.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -180,12 +180,12 @@ window.Quarto = {
 
 <div class="media-2col">
 <div class="media-texto">
-<p>A avaliação é composta por três provas (prosaicamente denominadas <span class="math inline">\(\text{P}_1\)</span>, <span class="math inline">\(\text{P}_2\)</span> e <span class="math inline">\(\text{P}_3\)</span>). Enquanto a <span class="math inline">\(\text{P}_1\)</span> abordará apenas um “conteúdo novo”, a <span class="math inline">\(\text{P}_2\)</span> e a <span class="math inline">\(\text{P}_3\)</span> serão parcialmente cumulativas, cobrindo majoritariamente o conteúdo novo, mas incluindo questões do conteúdo novo da prova imediatamente anterior.</p>
+<p>A avaliação é composta por três provas (prosaicamente denominadas <span class="math inline">\(\text{P}_1\)</span>, <span class="math inline">\(\text{P}_2\)</span> e <span class="math inline">\(\text{P}_3\)</span>). Todas as avaliações serão discursivas, não cumulativas e sem consulta. No mínimo, 80% da pontuação da prova será adaptada — não necessariamente igual — dos problemas nas listas de exercícios; o restante será vinculado a questões inéditas.</p>
 </div>
 <div class="media-formula">
 <p><span class="rotulo">Cálculo da Média Semestral</span></p>
 <p><span class="math display">\[
-\text{MS} \doteq \frac{2 \cdot \left( \text{P}_1 + \text{P}_1 \right) + 3 \cdot \text{P}_3 }{7}
+\text{MS} \doteq \frac{\text{P}_1 + \text{P}_2 + \text{P}_3}{3}
 \]</span></p>
 </div>
 </div>
@@ -203,50 +203,92 @@ window.Quarto = {
 </div>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 16%">
-<col style="width: 19%">
-<col style="width: 15%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 34%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: center;">Avaliação</th>
 <th style="text-align: center;">Data</th>
 <th style="text-align: center;">Peso</th>
-<th style="text-align: center;">Conteúdo Novo</th>
-<th style="text-align: center;">Conteúdo Anterior</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: center;"><span class="math inline">\(\text{P}_1\)</span></td>
 <td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">100%</td>
-<td style="text-align: center;">0%</td>
+<td style="text-align: center;">1</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><span class="math inline">\(\text{P}_2\)</span></td>
 <td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">3</td>
-<td style="text-align: center;">85%</td>
-<td style="text-align: center;">15%</td>
+<td style="text-align: center;">1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><span class="math inline">\(\text{P}_3\)</span></td>
 <td style="text-align: center;">xx/xx/2027</td>
-<td style="text-align: center;">3</td>
-<td style="text-align: center;">80%</td>
-<td style="text-align: center;">20%</td>
+<td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
-<p>Pesos e proporções foram calibrados para que cada terço do conteúdo do semestre corresponda, aproximadamente, a um terço da nota final.</p>
 </section>
 <section id="aprovação" class="level2">
 <h2 class="anchored" data-anchor-id="aprovação">Aprovação</h2>
-<p>Será considerado aprovado o discente que obtiver média final igual ou superior a 5,0 e possuir, no mínimo, frequência de 75%. Não haverá prova final.</p>
+<p>Será considerado aprovado o discente que obtiver média semestral igual ou superior a 5,0 e possuir, no mínimo, frequência de 75%. Não haverá prova final.</p>
+</section>
+<section id="recuperação" class="level2">
+<h2 class="anchored" data-anchor-id="recuperação">Recuperação</h2>
+<p>Haverá no curso um mecanismo de recuperação. Em particular, a <span class="math inline">\(\text{P}_2\)</span> e a <span class="math inline">\(\text{P}_3\)</span> conterão questões <em>opcionais</em> visando à recuperação dos discentes que, na prova imediatamente anterior, obtiveram nota inferior a 5,0, mas igual ou superior a 2,5.</p>
+<div class="callout callout-style-simple callout-warning no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Alunos que faltarem à prova original ou tiverem obtido nota inferior a 2,5 não poderão se beneficiar das questões de recuperação.</p>
+</div>
+</div>
+</div>
+<p>A depender do desempenho nestes problemas adicionais, a nota da prova anterior poderá ser “atualizada”. Sendo <span class="math inline">\(\text{P}_i\)</span> a nota originalmente obtida na prova <span class="math inline">\(i \in \{1,2\}\)</span> e <span class="math inline">\(r \in [0,1]\)</span> a proporção da pontuação obtida nas questões adicionais na prova <span class="math inline">\(i+1\)</span>, a nova nota considerada para a prova <span class="math inline">\(i\)</span> no cômputo da média semestral será <span class="math inline">\(\text{P}_i'\)</span>, definida como:</p>
+<p><span class="math display">\[
+\text{P}_i' = \min \left(5;\ \text{P}_i + 3 \cdot r \right)
+\]</span></p>
+<p>Na prática, discentes com desempenho mais próximo de 5,0 na avaliação original precisarão de uma proporção menor da pontuação nas questões adicionais para chegar na nota de aprovação, qual seja, 5,0. Tal relação é ilustrada na tabela abaixo.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 70%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Nota Original</th>
+<th style="text-align: center;">Desempenho Mínimo (%) para a Nota 5,0</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">2,5</td>
+<td style="text-align: center;">83,<span class="periodo">3</span>%</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3,0</td>
+<td style="text-align: center;">66,<span class="periodo">6</span>%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3,5</td>
+<td style="text-align: center;">50,0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4,0</td>
+<td style="text-align: center;">33,<span class="periodo">3</span>%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4,5</td>
+<td style="text-align: center;">16,<span class="periodo">6</span>%</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="segunda-chamada" class="level2">
 <h2 class="anchored" data-anchor-id="segunda-chamada">Segunda Chamada</h2>

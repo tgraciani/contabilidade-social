@@ -32,28 +32,35 @@
     "href": "index.html#atendimento",
     "title": "Contabilidade Social",
     "section": "Atendimento",
-    "text": "Atendimento\nAtendimentos devem ser agendados antecipadamente por e-mail e ocorrerão na Sala 306, no bloco da Faculdade de Economia."
+    "text": "Atendimento\nAtendimentos devem ser agendados antecipadamente por e-mail e ocorrerão na Sala 305, no bloco da Faculdade de Economia."
   },
   {
     "objectID": "avaliacao.html",
     "href": "avaliacao.html",
     "title": "Avaliação",
     "section": "",
-    "text": "A avaliação é composta por três provas (prosaicamente denominadas \\(\\text{P}_1\\), \\(\\text{P}_2\\) e \\(\\text{P}_3\\)). Enquanto a \\(\\text{P}_1\\) abordará apenas um “conteúdo novo”, a \\(\\text{P}_2\\) e a \\(\\text{P}_3\\) serão parcialmente cumulativas, cobrindo majoritariamente o conteúdo novo, mas incluindo questões do conteúdo novo da prova imediatamente anterior.\n\n\nCálculo da Média Semestral\n\\[\n\\text{MS} \\doteq \\frac{2 \\cdot \\left( \\text{P}_1 + \\text{P}_1 \\right) + 3 \\cdot \\text{P}_3 }{7}\n\\]"
+    "text": "A avaliação é composta por três provas (prosaicamente denominadas \\(\\text{P}_1\\), \\(\\text{P}_2\\) e \\(\\text{P}_3\\)). Todas as avaliações serão discursivas, não cumulativas e sem consulta. No mínimo, 80% da pontuação da prova será adaptada — não necessariamente igual — dos problemas nas listas de exercícios; o restante será vinculado a questões inéditas.\n\n\nCálculo da Média Semestral\n\\[\n\\text{MS} \\doteq \\frac{\\text{P}_1 + \\text{P}_2 + \\text{P}_3}{3}\n\\]"
   },
   {
     "objectID": "avaliacao.html#calendário",
     "href": "avaliacao.html#calendário",
     "title": "Avaliação",
     "section": "Calendário",
-    "text": "Calendário\n\n\n\n\n\n\nAs datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula.\n\n\n\n\n\n\n\n\n\n\n\n\n\nAvaliação\nData\nPeso\nConteúdo Novo\nConteúdo Anterior\n\n\n\n\n\\(\\text{P}_1\\)\nxx/xx/2027\n2\n100%\n0%\n\n\n\\(\\text{P}_2\\)\nxx/xx/2027\n3\n85%\n15%\n\n\n\\(\\text{P}_3\\)\nxx/xx/2027\n3\n80%\n20%\n\n\n\nPesos e proporções foram calibrados para que cada terço do conteúdo do semestre corresponda, aproximadamente, a um terço da nota final."
+    "text": "Calendário\n\n\n\n\n\n\nAs datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula.\n\n\n\n\n\n\n\n\n\n\n\nAvaliação\nData\nPeso\n\n\n\n\n\\(\\text{P}_1\\)\nxx/xx/2027\n1\n\n\n\\(\\text{P}_2\\)\nxx/xx/2027\n1\n\n\n\\(\\text{P}_3\\)\nxx/xx/2027\n1"
   },
   {
     "objectID": "avaliacao.html#aprovação",
     "href": "avaliacao.html#aprovação",
     "title": "Avaliação",
     "section": "Aprovação",
-    "text": "Aprovação\nSerá considerado aprovado o discente que obtiver média final igual ou superior a 5,0 e possuir, no mínimo, frequência de 75%. Não haverá prova final."
+    "text": "Aprovação\nSerá considerado aprovado o discente que obtiver média semestral igual ou superior a 5,0 e possuir, no mínimo, frequência de 75%. Não haverá prova final."
+  },
+  {
+    "objectID": "avaliacao.html#recuperação",
+    "href": "avaliacao.html#recuperação",
+    "title": "Avaliação",
+    "section": "Recuperação",
+    "text": "Recuperação\nHaverá no curso um mecanismo de recuperação. Em particular, a \\(\\text{P}_2\\) e a \\(\\text{P}_3\\) conterão questões opcionais visando à recuperação dos discentes que, na prova imediatamente anterior, obtiveram nota inferior a 5,0, mas igual ou superior a 2,5.\n\n\n\n\n\n\nAlunos que faltarem à prova original ou tiverem obtido nota inferior a 2,5 não poderão se beneficiar das questões de recuperação.\n\n\n\nA depender do desempenho nestes problemas adicionais, a nota da prova anterior poderá ser “atualizada”. Sendo \\(\\text{P}_i\\) a nota originalmente obtida na prova \\(i \\in \\{1,2\\}\\) e \\(r \\in [0,1]\\) a proporção da pontuação obtida nas questões adicionais na prova \\(i+1\\), a nova nota considerada para a prova \\(i\\) no cômputo da média semestral será \\(\\text{P}_i'\\), definida como:\n\\[\n\\text{P}_i' = \\min \\left(5;\\ \\text{P}_i + 3 \\cdot r \\right)\n\\]\nNa prática, discentes com desempenho mais próximo de 5,0 na avaliação original precisarão de uma proporção menor da pontuação nas questões adicionais para chegar na nota de aprovação, qual seja, 5,0. Tal relação é ilustrada na tabela abaixo.\n\n\n\n\n\n\n\nNota Original\nDesempenho Mínimo (%) para a Nota 5,0\n\n\n\n\n2,5\n83,3%\n\n\n3,0\n66,6%\n\n\n3,5\n50,0%\n\n\n4,0\n33,3%\n\n\n4,5\n16,6%"
   },
   {
     "objectID": "avaliacao.html#segunda-chamada",
@@ -70,48 +77,6 @@
     "text": "Frequência\nA frequência registrada no Portal Acadêmico da UFMT seguirá rigorosamente o registro de assinaturas feito durante o horário de aula. Como previsto pela Resolução CONSEPE nº 63/2018 (art. 15, § 3º), não haverá abono de faltas."
   },
   {
-    "objectID": "metodologia.html",
-    "href": "metodologia.html",
-    "title": "Metodologia",
-    "section": "",
-    "text": "A estrutura do curso—envolvendo a forma de exposição, a ênfase na resolução ativa de exercícios e a avaliação mais diluída—possui suporte em achados da área de Psicologia Cognitiva. Para os interessados, indico referências sobre aprendizagem eficaz ao final desta página (são excelentes leituras para o período de férias).1\\(^{,}\\)2"
-  },
-  {
-    "objectID": "metodologia.html#anotações",
-    "href": "metodologia.html#anotações",
-    "title": "Metodologia",
-    "section": "Anotações",
-    "text": "Anotações\nAs aulas serão predominantemente expositivo-dialogadas e, como parte da exposição será derivada de referências suplementares mais avançadas, recomenda-se a prática de tomar notas durante os encontros."
-  },
-  {
-    "objectID": "metodologia.html#leitura-das-referências",
-    "href": "metodologia.html#leitura-das-referências",
-    "title": "Metodologia",
-    "section": "Leitura das Referências",
-    "text": "Leitura das Referências\nUm simples “acompanhamento” das aulas frequentemente produz uma ilusão de competência: uma sensação imediata de compreensão que não se sustenta quando o estudante precisa aplicar o conteúdo de forma autônoma. Nesse contexto, e apesar de não ser mandatória, recomenda-se a leitura das referências básicas listadas na página do Programa antes ou após as aulas."
-  },
-  {
-    "objectID": "metodologia.html#listas-de-exercícios-e-gabaritos",
-    "href": "metodologia.html#listas-de-exercícios-e-gabaritos",
-    "title": "Metodologia",
-    "section": "Listas de Exercícios e Gabaritos",
-    "text": "Listas de Exercícios e Gabaritos\nAs listas disponibilizadas na página de Materiais constituem o núcleo da disciplina e foram calibradas para gerar um atrito cognitivo “desejável”. Também são disponibilizados gabaritos para as questões para fins de verificação e correção (evidências vêm apontando sistematicamente que a leitura de respostas sem uma tentativa genuína de resolução própria é ineficaz para gerar aprendizado)."
-  },
-  {
-    "objectID": "metodologia.html#avaliação-progressiva",
-    "href": "metodologia.html#avaliação-progressiva",
-    "title": "Metodologia",
-    "section": "Avaliação Progressiva",
-    "text": "Avaliação Progressiva\nA estrutura progressiva de avaliações—com as primeiras detendo um peso menor na composição da média semestral—, descrita na página de Avaliação, foi desenhada para incentivar a prática distribuída ao longo do semestre e possibilitar um “recálculo da rota”, caso necessário.\nNesse sentido, na ocasião de um resultado “negativo” ou aquém do desejado, há espaço para manobrar uma mudança de estratégia e evitar uma reprovação. Nestes casos, recomenda-se a busca pelo atendimento (vide a respectiva seção na página de Início).\nEm sua grande maioria, as questões de prova serão baseadas em problemas das Listas de Exercícios para incentivar a devida prática e garantir transparência e previsibilidade quanto ao nível de domínio esperado nas avaliações."
-  },
-  {
-    "objectID": "metodologia.html#footnotes",
-    "href": "metodologia.html#footnotes",
-    "title": "Metodologia",
-    "section": "Notas de rodapé",
-    "text": "Notas de rodapé\n\n\nBrown, Peter C., Henry L. Roediger III e Mark A. McDaniel. 2014. Make It Stick: The Science of Successful Learning. Harvard University Press.↩︎\nDunlosky, John, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan e Daniel T. Willingham. 2013. “Improving Students’ Learning with Effective Learning Techniques: Promising Directions from Cognitive and Educational Psychology.” Psychological Science in the Public Interest 14 (1): 4–58.↩︎"
-  },
-  {
     "objectID": "programa.html",
     "href": "programa.html",
     "title": "Programa do Curso",
@@ -123,13 +88,13 @@
     "href": "programa.html#estrutura-programática",
     "title": "Programa do Curso",
     "section": "Estrutura Programática",
-    "text": "Estrutura Programática\n\n\n\n\n\n\nNotaI. Sistema de Contas Nacionais\n\n\n\n\n\n\n\nReferências Básicas\n\nPaulani e Braga (2020) · Cap. 1, 3, 4 e 5\nFeijó e Ramos (2017) · Cap. 1, 2, 3, 4 e 8.\n\nCobertura similar, mas mais técnica, à de Paulani e Braga (2020). Discute o SCT.\n\n\n\n\nReferências Suplementares\n\nBCB (2016, 2018, 2025)\nIBGE (2004, 2016, 2026)\nUnited Nations (2009)\n\n\n\nConteúdos\n\nConceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto; identidade versus causalidade; introdução ao “modelo Keynesiano simples”; outros agregados do Sistema de Contas Nacionais; identidades contábeis fundamentais; contabilidade real versus nominal; deflator do produto; medidas derivadas do produto (PIB per capita e PIB PPC); aspectos práticos e limites da mensuração do produto; introdução às Contas Econômicas Integradas; Tabela de Recursos e Usos; Sistema de Contas Trimestrais; especificidades dos dados trimestrais e sazonalização; IBC-Br.\n\n\n\n\n\n\n\n\n\n\nNotaII. Balanço de Pagamentos\n\n\n\n\n\n\n\nReferências Násicas\n\nPaulani e Braga (2020) · Cap. 6\nFeijó e Ramos (2017) · Cap. 5\n\nCobertura similar, mas mais técnica, à de Paulani e Braga (2020).\n\nIudícibus (2011) · Cap. 3\n\nLivro-texto de Contabilidade (aborda o Princípio das Partidas Dobradas formalmente).\n\n\n\n\nReferências Suplementares\n\nIMF (2009)\nMinistério da Economia (2020)\nSchmitt-Grohé, Uribe e Woodford (2021) · Cap. 4\nUnited Nations (2009)\n\n\n\nConteúdos\n\nDefinição e princípios fundamentais do Balanço de Pagamentos (residência econômica e partida dobrada); estrutura do Balanço de Pagamentos (Conta Corrente, Conta de Capital e Conta Financeira); covenção de sinais e definição dos saldos; registro prático de operações; relações contábeis e articulação com o Sistema de Contas Nacionais; implicações contábeis dos regimes cambiais na dinâmica de reservas; principais indicadores de vulnerabilidade; outras estatísticas do setor externo (fluxo cambial, termos de troca; índices de preço e quantum; índice de abertura comercial).\n\n\n\n\n\n\n\n\n\n\nNotaIII. Sistema Monetário\n\n\n\n\n\n\n\nReferências Básicas\n\nPaulani e Braga (2020) · Cap. 7, 8 e 9\nFeijó e Ramos (2017) · Cap. 6\n\n\n\nReferências Suplementares\n\n\n\n\n\nConteúdos\n\nDefinição funcional da moeda; definições preliminares (sistema emissor e público); definição dos agregados monetários; introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (compulsório, redesconto de liquidez e mercado aberto); ; operacionalização da política monetária (mercado de reservas, meta da taxa Selic e taxa Selic efetiva); modelo do multiplicador monetário; Teoria Quantitativa da Moeda.\n\n\n\n\n\n\n\n\n\n\nNotaIV. Matriz Insumo-Produto\n\n\n\n\n\n\n\nReferências Básicas\n\nMiller e Blair (2009), Cap. 1 e 2\nFeijó e Ramos (2017), Cap. 9, 10 e 11\n\n\n\nReferências Suplementares\n\n\n\n\n\nConteúdos\n\nDefinição e estrutura dos dados de insumo-produto; articulação com o sistema de contas nacionais; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de Leontief; matriz de coeficientes técnicos e matriz inversa de Leontief; exemplos numéricos de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências; modelo aberto versus fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.\n\n\n\n\n\n\n\n\n\n\nNotaV. Indicadores do Mercado de Trabalho\n\n\n\n\n\n\n\nReferências Básicas\n\n\n\n\n\nReferências Suplementares\n\n\n\n\n\nConteúdos\n\nConceitos fundamentais da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua versus registro administrativo (PNAD Contínua versus Novo CAGED); indicadores de rendimento e custo do trabalho (rendimento médio real habitual versus efetivo e massa de rendimento real); modelagem da demanda e da oferta de trabalho; introdução à taxa natural de desemprego; introdução a indicadores sintéticos de bem-estar social."
+    "text": "Estrutura Programática\n\n\n\n\n\n\nNotaI. Sistema de Contas Nacionais\n\n\n\n\n\n\n\nReferências Básicas\n\nPaulani e Braga (2020) · Cap. 1, 3, 4 e 5\nFeijó e Ramos (2017) · Cap. 1, 2, 3, 4 e 8.\n\n\n\nReferências Suplementares\n\nBCB (2016, 2018, 2025)\nIBGE (2004, 2016, 2026)\nUnited Nations (2009)\n\n\n\nConteúdos\n\nConceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto; identidade versus causalidade; introdução ao “modelo Keynesiano simples”; outros agregados do Sistema de Contas Nacionais; identidades contábeis fundamentais; contabilidade real versus nominal; deflator do produto; medidas derivadas do produto (PIB per capita e PIB PPC); aspectos práticos e limites da mensuração do produto; introdução às Contas Econômicas Integradas; Tabela de Recursos e Usos; Sistema de Contas Trimestrais; especificidades dos dados trimestrais e sazonalização; IBC-Br.\n\n\n\n\n\n\n\n\n\n\nNotaII. Balanço de Pagamentos\n\n\n\n\n\n\n\nReferências Básicas\n\nPaulani e Braga (2020) · Cap. 6\nFeijó e Ramos (2017) · Cap. 5\n\nCobertura similar, mas mais técnica, à de Paulani e Braga (2020).\n\n\n\n\nReferências Suplementares\n\nIudícibus (2011) · Cap. 3\n\nLivro-texto de Contabilidade (aborda o Princípio das Partidas Dobradas formalmente).\n\nIMF (2009)\nMinistério da Economia (2020)\nUnited Nations (2009)\n\n\n\nConteúdos\n\nDefinição e princípios fundamentais do Balanço de Pagamentos (residência econômica e partida dobrada); estrutura do Balanço de Pagamentos (Conta Corrente, Conta de Capital e Conta Financeira); covenção de sinais e definição dos saldos; registro prático de operações; relações contábeis e articulação com o Sistema de Contas Nacionais; implicações contábeis dos regimes cambiais na dinâmica de reservas; principais indicadores de vulnerabilidade; outras estatísticas do setor externo (fluxo cambial, termos de troca; índices de preço e quantum; índice de abertura comercial).\n\n\n\n\n\n\n\n\n\n\nNotaIII. Sistema Monetário\n\n\n\n\n\n\n\nReferências Básicas\n\nPaulani e Braga (2020) · Cap. 7, 8 e 9\nFeijó e Ramos (2017) · Cap. 6\n\nCobertura similar, mas mais técnica, à de Paulani e Braga (2020).\n\n\n\n\nReferências Suplementares\n\nAssaf Neto (2018) · Cap. 2, 3 e 4\nIMF (2016)\n\n\n\nConteúdos\n\nDefinição funcional da moeda; definições preliminares (sistema emissor e público); definição dos agregados monetários; introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (depósitos compulsórios, redesconto de liquidez e operações de mercado aberto); operacionalização da política monetária; modelo do multiplicador monetário; Teoria Quantitativa da Moeda.\n\n\n\n\n\n\n\n\n\n\nNotaIV. Matriz Insumo-Produto\n\n\n\n\n\n\n\nReferências Básicas\n\nMiller e Blair (2009), Cap. 1 e 2\n\n\n\nReferências Suplementares\n\nFeijó e Ramos (2017), Cap. 9, 10 e 11\nIBGE (1997)\n\n\n\nConteúdos\n\nEstrutura dos dados de insumo-produto; articulação com o sistema de contas nacionais; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de insumo-produto; matriz de coeficientes técnicos e matriz inversa de Leontief; análise de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências; modelo aberto versus fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.\n\n\n\n\n\n\n\n\n\n\nNotaV. Indicadores do Mercado de Trabalho\n\n\n\n\n\n\n\nReferências Básicas\n\n\nReferências Suplementares\n\nBorjas (2024)\nEhrenberg e Smith (2012)\nIBGE (2020, 2024, 2025)\nAlmeida, Sousa, Pateo e Albuquerque 2018\nFriedman (1968)\nPhelps (1967, 1968)\nJannuzzi\n\n\n\nConteúdos\n\nConceitos da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua versus registros administrativos; indicadores de rendimento e custo do trabalho (rendimento médio real habitual versus efetivo e massa de rendimento real); modelo clássico do mercado de trabalho trabalho; introdução à taxa natural de desemprego."
   },
   {
     "objectID": "programa.html#bibliografia",
     "href": "programa.html#bibliografia",
     "title": "Programa do Curso",
     "section": "Bibliografia",
-    "text": "Bibliografia\nNenhum livro-texto específico será “seguido”. Para estudar com segurança, consulte as referências básicas indicadas em cada tópico no programa: todas estão disponíveis na pasta Referências da página de Materiais."
+    "text": "Bibliografia\nNenhum livro-texto específico será “seguido”. Para estudar com segurança, consulte ao menos as referências básicas indicadas em cada tópico no programa: todas estão disponíveis na pasta Referências da página de Materiais."
   }
 ]
