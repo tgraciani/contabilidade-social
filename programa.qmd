@@ -31,7 +31,6 @@ Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro, em nível
 
 - Paulani e Braga (2020) · Cap. 1, 3, 4 e 5
 - Feijó e Ramos (2017) · Cap. 1, 2, 3, 4 e 8.
-    - Cobertura similar, mas mais técnica, à de Paulani e Braga (2020). Discute o SCT.
 
 :::
 
@@ -58,22 +57,21 @@ Conceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoqu
 ::: {.refs}
 
 ::: {.refs-col}
-[Referências Násicas]{.rotulo}
+[Referências Básicas]{.rotulo}
 
 - Paulani e Braga (2020) · Cap. 6
 - Feijó e Ramos (2017) · Cap. 5
     - Cobertura similar, mas mais técnica, à de Paulani e Braga (2020).
-- Iudícibus (2011) · Cap. 3
-    - Livro-texto de Contabilidade (aborda o Princípio das Partidas Dobradas formalmente).
 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
+- Iudícibus (2011) · Cap. 3
+    - Livro-texto de Contabilidade (aborda o Princípio das Partidas Dobradas formalmente).
 - IMF (2009)
 - Ministério da Economia (2020)
-- Schmitt-Grohé, Uribe e Woodford (2021) · Cap. 4
 - United Nations (2009)
 
 
@@ -98,12 +96,14 @@ Definição e princípios fundamentais do Balanço de Pagamentos (residência ec
 
 - Paulani e Braga (2020) · Cap. 7, 8 e 9
 - Feijó e Ramos (2017) · Cap. 6
+    - Cobertura similar, mas mais técnica, à de Paulani e Braga (2020).
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
--
+- Assaf Neto (2018) · Cap. 2, 3 e 4
+- IMF (2016)
 :::
 
 :::
@@ -111,7 +111,7 @@ Definição e princípios fundamentais do Balanço de Pagamentos (residência ec
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Definição funcional da moeda; definições preliminares (sistema emissor e público); definição dos agregados monetários; introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (compulsório, redesconto de liquidez e mercado aberto); ; operacionalização da política monetária (mercado de reservas, meta da taxa Selic e taxa Selic efetiva); modelo do multiplicador monetário; Teoria Quantitativa da Moeda.
+Definição funcional da moeda; definições preliminares (sistema emissor e público); definição dos agregados monetários; introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (depósitos compulsórios, redesconto de liquidez e operações de mercado aberto); operacionalização da política monetária; modelo do multiplicador monetário; Teoria Quantitativa da Moeda.
 :::
 
 :::
@@ -124,13 +124,14 @@ Definição funcional da moeda; definições preliminares (sistema emissor e pú
 [Referências Básicas]{.rotulo}
 
 - Miller e Blair (2009), Cap. 1 e 2
-- Feijó e Ramos (2017), Cap. 9, 10 e 11
+
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- 
+- Feijó e Ramos (2017), Cap. 9, 10 e 11
+- IBGE (1997)
 :::
 
 :::
@@ -138,7 +139,7 @@ Definição funcional da moeda; definições preliminares (sistema emissor e pú
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Definição e estrutura dos dados de insumo-produto; articulação com o sistema de contas nacionais; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de Leontief; matriz de coeficientes técnicos e matriz inversa de Leontief; exemplos numéricos de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências; modelo aberto *versus* fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.
+Estrutura dos dados de insumo-produto; articulação com o sistema de contas nacionais; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de insumo-produto; matriz de coeficientes técnicos e matriz inversa de Leontief; análise de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências; modelo aberto *versus* fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.
 :::
 
 :::
@@ -150,13 +151,19 @@ Definição e estrutura dos dados de insumo-produto; articulação com o sistema
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- 
+
+- Borjas (2024)
+- Ehrenberg e Smith (2012)
+- IBGE (2020, 2024, 2025)
+- Almeida, Sousa, Pateo e Albuquerque 2018
+- Friedman (1968)
+- Phelps (1967, 1968)
+- Jannuzzi
 :::
 
 :::
@@ -164,11 +171,11 @@ Definição e estrutura dos dados de insumo-produto; articulação com o sistema
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Conceitos fundamentais da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua versus registro administrativo (PNAD Contínua *versus* Novo CAGED); indicadores de rendimento e custo do trabalho (rendimento médio real habitual *versus* efetivo e massa de rendimento real); modelagem da demanda e da oferta de trabalho; introdução à taxa natural de desemprego; introdução a indicadores sintéticos de bem-estar social.
+Conceitos da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua *versus* registros administrativos; indicadores de rendimento e custo do trabalho (rendimento médio real habitual *versus* efetivo e massa de rendimento real); modelo clássico do mercado de trabalho trabalho; introdução à taxa natural de desemprego.
 :::
 
 :::
 
 ## Bibliografia
 
-Nenhum livro-texto específico será "seguido". Para estudar com segurança, consulte as referências básicas indicadas em cada tópico no programa: todas estão disponíveis na pasta *Referências* da página de [Materiais](materiais.qmd).
+Nenhum livro-texto específico será "seguido". Para estudar com segurança, consulte ao menos as referências básicas indicadas em cada tópico no programa: todas estão disponíveis na pasta *Referências* da página de [Materiais](materiais.qmd).

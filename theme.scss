@@ -570,3 +570,9 @@ a.lightbox {
 #footnotes > h2 {
   display: none;
 }
+
+// Barra sobre o período de dízimas periódicas
+.periodo {
+  text-decoration: overline;
+  text-decoration-thickness: 1px;
+}
