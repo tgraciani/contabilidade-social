@@ -576,3 +576,22 @@ a.lightbox {
   text-decoration: overline;
   text-decoration-thickness: 1px;
 }
+
+// Cronograma: larguras fixas das colunas (ajuste as porcentagens aqui)
+.cronograma table {
+  table-layout: fixed;
+  width: 100%;
+
+  th:nth-child(1) { width: 6%; }   // #
+  th:nth-child(2) { width: 9%; }   // Data
+  th:nth-child(3) { width: 17%; }  // Tópico
+  th:nth-child(4) { width: 48%; }  // Conteúdo
+  th:nth-child(5) { width: 20%; }  // Leitura
+
+  th:first-child, td:first-child,
+  th:nth-child(2), td:nth-child(2) {
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+    text-align: center;
+  }
+}
