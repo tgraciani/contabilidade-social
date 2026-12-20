@@ -174,4 +174,4 @@ Conceitos da força de trabalho (população em idade de trabalhar, força de tr
 
 ## Bibliografia
 
-Nenhum livro-texto específico será "seguido" e, frequentemente, referências para além das "padrão" serão utilizadas durante as aulas. Para estudar com segurança, consulte *ao menos* as referências básicas indicadas em cada tópico no programa --- todas estão disponíveis na página de [Materiais](materiais.qmd) --- e as listas de exercícios.
+Nenhum livro-texto específico será "seguido". Para estudar com segurança, consulte ao menos as referências básicas indicadas em cada tópico no programa --- todas estão disponíveis na página de [Materiais](materiais.qmd) --- e as listas de exercícios.

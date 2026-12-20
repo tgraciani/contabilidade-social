@@ -35,12 +35,3 @@ Todos os materiais do curso estão disponíveis em pastas do *Google Drive*, as 
 [Abrir no *Drive*](https://drive.google.com/drive/folders/{{< var drive_provas >}}){.btn .btn-outline-primary target="_blank"}
 
 :::
-
-## Outras Fontes
-
-- [IBGE / Sistema de Contas Nacionais](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais.html)
-- [IBGE / Banco de Tabelas Estatísticas do IBGE (SIDRA)](https://sidra.ibge.gov.br/acervo)
-- [BCB / Sistema Gerenciador de Séries Temporais (SGS)](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
-- [CRAN / R Project](https://cran.r-project.org/)
-- [RStudio](https://posit.co/downloads)
-- [Ipeadata](https://www.ipeadata.gov.br/Default.aspx)

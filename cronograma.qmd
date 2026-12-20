@@ -4,20 +4,12 @@ title: "Cronograma"
 
 Datas e conteúdos podem ser ajustados ao longo do semestre; eventuais mudanças serão comunicadas em sala de aula. As referências indicadas para leitura estão disponíveis na página de [Materiais](materiais.qmd). 
 
-
-::: {.callout-warning appearance="simple" icon=false}
-Por simplicidade, referências serão chamadas por um sistema de abreviações conforme a lista abaixo. As numerações indicadas referem-se às paginas da referência citada.
-
-- *PB*: Paulani e Braga (2020).
-- *FR*: Feijó e Ramos (2017)
-:::
-
 ::: {.cronograma}
 
-| # | Data | Tópico | Conteúdo | Leitura |
+| # | Data | Tópico | Conteúdo | Leitura^[\[FR\] Feijó, Carmem Aparecida e Roberto Luís Olinto Ramos (Org.). 2017. *Contabilidade Social: Referência Atualizada das Contas Nacionais do Brasil*. 5 ed. Rio de Janeiro: Elsevier.]$^{,}$^[\[MB\] Miller, Ronald E. e Peter D. Blair. 2022. *Input–Output Analysis: Foundations and Extensions*. 3 ed. Cambridge: Cambridge University Press.]$^{,}$^[\[PB\] Paulani, Leda Maria e Marcio Bobik Braga. 2020. *A Nova Contabilidade Social: Uma Introdução à Macroeconomia*. 5 ed. São Paulo: Saraiva.] |
 |------|---------|-----------------|------------------------------------------------|--------------------|
-| 1 | 01/03 | I. Sistema de Contas Nacionais | Origem histórica das contas nacionais; conceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto, valor adicionado e dupla contagem. | PB: Cap. 1, 2 |
-| 2 | ? | I. Sistema de Contas Nacionais | Identidade *versus* causalidade; identidades contábeis fundamentais; setores institucionais; introdução ao "modelo Keynesiano simples"; outros agregados do Sistema de Contas Nacionais; introdução às Contas Econômicas Integradas. | PB: 2--25, 32--68 |
+| 1 | 01/03 | I. Sistema de Contas Nacionais | Origem histórica das contas nacionais; conceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto, valor adicionado e dupla contagem. | PB: 2--25, 32--68 |
+| 2 | ? | I. Sistema de Contas Nacionais | Identidade *versus* causalidade; identidades contábeis fundamentais; setores institucionais; introdução ao "modelo Keynesiano simples"; outros agregados do Sistema de Contas Nacionais; introdução às Contas Econômicas Integradas. | -- |
 | 3 | ? | I. Sistema de Contas Nacionais | Contabilidade real *versus* nominal; deflator do produto; medidas derivadas do produto (PIB per capita e PIB PPC); aspectos práticos e limites da mensuração do produto; fontes de dados, cálculo e revisões das contas nacionais; Tabela de Recursos e Usos. | — |
 | 4 | ? | I. Sistema de Contas Nacionais | Sistema de Contas Trimestrais; especificidades dos dados trimestrais e sazonalização; taxas de crescimento (contra período anterior, contra igual período do ano anterior, acumuladas; carrego estatístico); participação e contribuição setorial para o crescimento; IBC-Br. | — |
 | $\text{P}_1$ | ? |  | Ver [Avaliação](avaliacao.qmd). | — |
